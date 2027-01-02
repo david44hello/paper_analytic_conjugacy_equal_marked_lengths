@@ -1,0 +1,114 @@
+TeX_line	Paper_label	Environment	Lean_declaration	Status	Notes_and_open_bridges
+L107	Theorem A (mainanalytic)	maintheorem	AnalyticConjugacy.Paper.theorem_A_mainanalytic; AnalyticConjugacy.Paper.theorem_A_positive_measure_flatness_1D	PROVED_GIVEN	Trace-free norm vs focal spread equivalence and 1D positive-measure Taylor flatness proved; real-analytic conjugacy and normal-jet analytic continuation enter as typed hypotheses.
+L138	Theorem B (mainaverages)	maintheorem	AnalyticConjugacy.Paper.theorem_B_mainaverages_variational; AnalyticConjugacy.Paper.theorem_B_mainaverages_zeronorm; AnalyticConjugacy.BaseAverages.reversal_lower_bound	PROVED_GIVEN	Pythagorean loss, reversal lower bound, index-1 Courant-Fischer identity, monotonicity, and global compact-interval contraction proved; L2 compactness, common-eigenfunction sphere collapse, and shift-zero microlocal criterion enter as typed hypotheses.
+L164	Theorem C (mainorder)	maintheorem	AnalyticConjugacy.Paper.theorem_C_mainorder; AnalyticConjugacy.CollapseOrder.flat_point_log_limit; AnalyticConjugacy.CollapseOrder.no_flat_point_exponent_gap	PROVED_GIVEN	Flat-point log limit to 2, no-flat-point Sobolev-Poincare interpolation gap, finite-order scaling equivalence, and local bump energy scaling proved; weighted-energy comparison and real-analytic identity bridge enter as typed hypotheses.
+L185	Theorem D (mainaway)	maintheorem	AnalyticConjugacy.Paper.theorem_D_mainaway; AnalyticConjugacy.BaseAverages.contraction_of_iterated_gap; AnalyticConjugacy.BaseAverages.alternating_product_sobolev_decay	PROVED_GIVEN	Iterated Doeblin contraction and exponential Sobolev decay of arbitrary alternating products proved; iterated transition-law minorization and single-step real-analytic Sobolev smoothing enter as typed hypotheses.
+L228	Theorem E (mainpairing)	maintheorem	AnalyticConjugacy.Paper.theorem_E_mainpairing; AnalyticConjugacy.Pairing.polynomial_pairing_bootstrap; AnalyticConjugacy.Pairing.two_shift_sublevel_measure; AnalyticConjugacy.Pairing.two_shift_integral_lower_bound	PROVED_GIVEN	Graph involution algebra, full multi-scale dyadic bootstrap contradiction, Cauchy-Schwarz to J_star, two-shift sublevel measure and |E|^3 integral lower bound, sampling mass bound, and all-shift lower bound proved; geometric differential-flow discard bounds and period commutator ODE enter as typed hypotheses.
+L252	Theorem F (maintrace)	maintheorem	AnalyticConjugacy.Paper.theorem_F_maintrace; AnalyticConjugacy.SpectralTrace.sectionGain_reciprocal_integrable; AnalyticConjugacy.SpectralTrace.exceptional_shift_measure	PROVED_GIVEN	Exact exponent 4/(11d+1), section volume gain, edge-to-weight domination, exceptional-shift measure bound, and dyadic shell Holder integrability proved; Busemann maximum loop and transverse-section IFT patch bounds enter as typed hypotheses.
+L275	Theorem G (mainlaplace)	maintheorem	AnalyticConjugacy.Paper.theorem_G_mainlaplace; AnalyticConjugacy.Paper.theorem_G_mainlaplace_isometry_upper; AnalyticConjugacy.Laplace.basesquare_lower_from_heat	PROVED_GIVEN	Sharp heat-to-square Tauberian cutoff deriving R log R lower bound and marked-isometry O(R) immersion-trace duality bound proved; unfolded Cheeger-Yau pair lower bound, Li-Yau doubling, and immersion trace charts enter as typed hypotheses.
+L680	regionalpower	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L882	squareupper	theorem	AnalyticConjugacy.Laplace.dyadic_focal_band_regimes	PARTIAL	Dyadic focal-band summation regimes (R, R log R, R^q) proved; geometric focal-rank volume counting unformalized.
+L1115	uniformlagpower	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L1417	exteriorasymmetry	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L1658	flatcoincidence	theorem	AnalyticConjugacy.AnalyticFocal.focalSpread_flat_iff_traceFree_flat	PARTIAL	Sharp trace-free HS norm vs focal spread equivalence and 1D positive-measure cluster-point flatness proved; jet transport and analytic continuation unformalized.
+L1906	twoshiftcost	theorem	AnalyticConjugacy.Pairing.two_shift_sublevel_measure; AnalyticConjugacy.Pairing.two_shift_integral_lower_bound; AnalyticConjugacy.Pairing.bounded_integral_superlevel_mass	PROVED_GIVEN	Sublevel measure bound, |E|^3 D integral lower bound, and probability-space sampling step proved from the two-shift pair inequality; frame transport ODE unformalized.
+L2041	singleperiod	theorem	AnalyticConjugacy.Pairing.all_shift_pairing_lower_bound; AnalyticConjugacy.Pairing.graphInvolution_sq; AnalyticConjugacy.Pairing.graphProjection_isOrthogonalProjection	PROVED_GIVEN	Graph involution/projection algebra and all-shift lower bound proved from period upper bound and uniform lag bound; commutator ODE integration unformalized.
+L2258	almostfold	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L2487	addshifts	theorem	AnalyticConjugacy.Pairing.alternating_shift_sum	PARTIAL	Iterative odd-length alternating-sum bound proved from 3-shift bound; progression extraction unformalized.
+L2645	baseaverage	theorem	AnalyticConjugacy.BaseAverages.contraction_of_iterated_gap; AnalyticConjugacy.BaseAverages.alternating_product_sobolev_decay	PROVED_GIVEN	Iterated L2 contraction and exponential Sobolev decay of alternating products proved; geometric transition minorization and single-step Sobolev gain unformalized.
+L2812	analyticbundle	theorem	AnalyticConjugacy.Paper.theorem_A_mainanalytic	PARTIAL	Focal-coincidence consequences formalized conditionally; disk analyticity and Fourier integration by parts unformalized.
+L3093	regularsquare	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L3286	fixedspacing	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L3414	averagevariation	theorem	AnalyticConjugacy.BaseAverages.pythagorean_norm_loss; AnalyticConjugacy.BaseAverages.reversal_lower_bound; AnalyticConjugacy.BaseAverages.index_one_variational_identity; AnalyticConjugacy.BaseAverages.variationalValue_mono	PARTIAL	Pythagorean loss, reversal lower bound, index-1 identity, and Courant-Fischer monotonicity proved; L2 compactness and Aronszajn unique continuation unformalized.
+L3568	zeronorm	theorem	AnalyticConjugacy.BaseAverages.uniform_contraction_on_compact_shifts	PARTIAL	Global compact-interval contraction from near-zero and away-from-zero contraction proved; microlocal defect measure transport unformalized.
+L3877	alternatinglimit	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L4078	zeroorder	theorem	AnalyticConjugacy.CollapseOrder.flat_point_log_limit; AnalyticConjugacy.CollapseOrder.no_flat_point_exponent_gap	PROVED_GIVEN	Flat-point logarithmic limit to 2 and Sobolev-Poincare interpolation exponent gap proved; smoothing-scale elliptic estimates unformalized.
+L4243	isolatedloss	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L4455	weighteddefect	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L4696	isolatedspectrum	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L4903	collapsedhypersurface	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L5047	medianorder	theorem	AnalyticConjugacy.CollapseOrder.norm_loss_comparable_iff_variational; AnalyticConjugacy.CollapseOrder.local_bump_weighted_energy_scaling	PARTIAL	Scaling equivalences and local bump energy proved; real-analytic curve-selection weighted energy unformalized.
+L5198	smoothorder	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L5382	sharpsmooth	theorem	AnalyticConjugacy.CollapseOrder.norm_loss_comparable_iff_variational; AnalyticConjugacy.CollapseOrder.local_bump_weighted_energy_scaling	PARTIAL	Scaling equivalences and local bump energy proved; smooth signed-distance jet recovery and collar joining unformalized.
+L5790	flatweyl	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L6033	inverseshift	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L6402	reciprocaltrace	theorem	AnalyticConjugacy.SpectralTrace.reciprocalTrace_ae_pos_and_Lq	PROVED_GIVEN	Almost-everywhere positivity and L^q (0 < q < 1) integrability proved from truncated reciprocal bound; geometric measure estimate unformalized.
+L6615	transversetrace	corollary	-	UNFORMALIZED	Not formalized in this partial release.
+L6715	tracestrips	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L6810	stripscover	corollary	-	UNFORMALIZED	Not formalized in this partial release.
+L6858	tracecorner	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L6984	criticaltrace	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L7131	parallelfeet	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L7214	pairedlocal	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L7349	liftdivergence	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L7519	liftform	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L7657	smoothlift	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L7792	normalvariation	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L7901	phasevolume	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L8155	terminalphase	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L8272	slopetransfer	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L8471	edgesupport	theorem	AnalyticConjugacy.Paper.theorem_F_maintrace	PARTIAL	Support characterization and pointwise positivity on (-L, L) formalized conditionally; Busemann maximum loop unformalized.
+L8653	tracejumps	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L8842	tracevariation	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L9062	movingedge	theorem	AnalyticConjugacy.SpectralTrace.movingEdge_reciprocal_integrable; AnalyticConjugacy.SpectralTrace.edge_add_weight_le_rpow; AnalyticConjugacy.SpectralTrace.exceptional_shift_measure	PROVED_GIVEN	Edge-to-weight domination, exceptional-shift measure bound, and 0 < q < 4/(11d+4) reciprocal integrability proved; geometric trace lower bound unformalized.
+L9276	sectiongain	theorem	AnalyticConjugacy.SpectralTrace.sectionGain_exponent_eq; AnalyticConjugacy.SpectralTrace.section_volume_gain; AnalyticConjugacy.SpectralTrace.sectionGain_reciprocal_integrable	PROVED_GIVEN	Exact exponent 4/(11d+1), section volume gain algebra, exceptional-shift measure, and full dyadic shell Holder integrability proved; transverse-section IFT patch unformalized.
+L9429	regularpatch	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L9655	terminalgap	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L9906	onecurvatureradius	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L10105	rayneighbourhood	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L10213	meancurvatureradius	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L10520	weightedball	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L10658	firstmomentballs	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L11005	signedballs	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L11114	firstorderballs	corollary	-	UNFORMALIZED	Not formalized in this partial release.
+L11173	angularinterval	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L11376	oppositeleaves	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L11552	leafshape	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L11719	leafjacobi	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L11829	leafprimitive	corollary	-	UNFORMALIZED	Not formalized in this partial release.
+L11882	smallflow	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L12180	shorterspatial	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L12369	leafenergy	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L12514	normalmatch	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L12641	terminalmatch	corollary	-	UNFORMALIZED	Not formalized in this partial release.
+L12725	leafdistortion	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L12905	terminalpacking	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L13174	leafshell	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L13267	leafexponential	corollary	-	UNFORMALIZED	Not formalized in this partial release.
+L13306	allradial	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L13499	densitysum	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L13671	polarpower	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L14024	polargreen	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L14204	polarslide	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L14503	pairingpower	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L14732	listclustering	corollary	-	UNFORMALIZED	Not formalized in this partial release.
+L14807	spectralcoupling	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L14921	independentshifts	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L15064	greensumrule	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L15216	listexponents	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L15594	curvedshifts	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L15716	listendpoint	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L15866	relativespectra	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L16127	polarterminal	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L16389	greenlags	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L16525	twonormalizations	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L16629	heatdetection	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L16772	crossingspectral	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L16956	heatshort	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L17150	discretelists	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L17410	spectralwindow	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L17595	parallelphase	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L17751	finitespectral	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L17928	windowenergy	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L18067	phasewindow	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L18244	resonance	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L18404	relativecurvature	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L18557	signedwindows	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L18709	riccicharge	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L18900	foldspeeds	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L19129	fullslopes	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L19265	basewindows	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L19482	polynomialpairing	theorem	AnalyticConjugacy.Pairing.dyadic_geometric_growth; AnalyticConjugacy.Pairing.polynomial_pairing_bootstrap; AnalyticConjugacy.Pairing.pairing_zero_of_orbit_integral	PROVED_GIVEN	Complete multi-scale dyadic bootstrap contradiction and Cauchy-Schwarz step to J_star proved; discarded-triple measure bound unformalized.
+L19780	firstmomentricci	theorem	AnalyticConjugacy.SpectralTrace.firstMomentRicci_curvature_range_ineq	PARTIAL	Explicit k^2 <= 3 curvature-range polynomial inequality proved; Ricci charge geometric estimate unformalized.
+L19889	discretepower	theorem	-	UNFORMALIZED	Not formalized in this partial release.
+L20125	basesquare	theorem	AnalyticConjugacy.Laplace.basesquare_lower_from_heat; AnalyticConjugacy.Laplace.basesquare_isometry_upper	PROVED_GIVEN	Sharp Tauberian cutoff to R log R and marked-isometry O(R) immersion-trace duality bound proved; unfolded Cheeger-Yau and Li-Yau PDE bounds unformalized.
